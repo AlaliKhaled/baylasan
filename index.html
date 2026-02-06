@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="ar" dir="rtl" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>بيلسان الرياض - وكالة دعاية وإعلان</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&amp;display=swap" rel="stylesheet">
+  <script src="/_sdk/element_sdk.js"></script>
+  <style>
+    body {
+      box-sizing: border-box;
+      font-family: 'Tajawal', sans-serif;
+    }
+    
+    .gradient-gold {
+      background: linear-gradient(135deg, #c9a227 0%, #e8d48b 50%, #c9a227 100%);
+    }
+    
+    .text-gold {
+      color: #c9a227;
+    }
+    
+    .border-gold {
+      border-color: #c9a227;
+    }
+    
+    .bg-dark {
+      background-color: #1a1a2e;
+    }
+    
+    .bg-darker {
+      background-color: #0f0f1a;
+    }
+    
+    .card-hover {
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .card-hover:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 25px 50px -12px rgba(201, 162, 39, 0.25);
+    }
+    
+    .whatsapp-btn {
+      background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
+      transition: all 0.3s ease;
+    }
+    
+    .whatsapp-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4);
+    }
+    
+    .hero-pattern {
+      background-image: 
+        radial-gradient(circle at 20% 50%, rgba(201, 162, 39, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(201, 162, 39, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 40% 80%, rgba(201, 162, 39, 0.05) 0%, transparent 30%);
+    }
+    
+    .shine {
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .shine::after {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: linear-gradient(
+        to bottom right,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(255, 255, 255, 0.1) 50%,
+        rgba(255, 255, 255, 0) 100%
+      );
+      transform: rotate(45deg);
+      animation: shine 3s infinite;
+    }
+    
+    @keyframes shine {
+      0% { transform: translateX(-100%) rotate(45deg); }
+      100% { transform: translateX(100%) rotate(45deg); }
+    }
+    
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+    
+    .float-animation {
+      animation: float 3s ease-in-out infinite;
+    }
+    
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    .animate-fadeInUp {
+      animation: fadeInUp 0.8s ease-out forwards;
+    }
+    
+    .delay-100 { animation-delay: 0.1s; }
+    .delay-200 { animation-delay: 0.2s; }
+    .delay-300 { animation-delay: 0.3s; }
+    .delay-400 { animation-delay: 0.4s; }
+    
+    .service-icon {
+      width: 80px;
+      height: 80px;
+    }
+    
+    .scroll-smooth {
+      scroll-behavior: smooth;
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full bg-darker text-white scroll-smooth overflow-auto">
+  <div class="min-h-full"><!-- Navigation -->
+   <nav class="fixed top-0 left-0 right-0 z-50 bg-darker/95 backdrop-blur-md border-b border-gold/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="flex items-center justify-between h-20">
+      <div class="flex items-center gap-3">
+       <div class="w-12 h-12 gradient-gold rounded-xl flex items-center justify-center shine">
+        <svg class="w-7 h-7 text-darker" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+        </svg>
+       </div>
+       <div>
+        <h1 id="nav-company-name" class="text-xl font-bold text-gold">بيلسان الرياض</h1>
+        <p class="text-xs text-gray-400">وكالة دعاية وإعلان</p>
+       </div>
+      </div>
+      <div class="hidden md:flex items-center gap-8"><a href="#services" class="text-gray-300 hover:text-gold transition-colors">خدماتنا</a> <a href="#about" class="text-gray-300 hover:text-gold transition-colors">من نحن</a> <a href="#contact" class="whatsapp-btn px-6 py-2.5 rounded-full text-white font-medium flex items-center gap-2">
+        <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+        </svg> تواصل معنا </a>
+      </div><button id="mobile-menu-btn" class="md:hidden text-gold p-2">
+       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+       </svg></button>
+     </div>
+    </div><!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-dark border-t border-gold/20">
+     <div class="px-4 py-4 space-y-3"><a href="#services" class="block py-2 text-gray-300 hover:text-gold">خدماتنا</a> <a href="#about" class="block py-2 text-gray-300 hover:text-gold">من نحن</a>
+     </div>
+    </div>
+   </nav><!-- Hero Section -->
+   <section class="min-h-screen flex items-center justify-center hero-pattern pt-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+     <div class="text-center">
+      <div class="inline-block mb-6 animate-fadeInUp"><span class="px-4 py-2 bg-gold/10 border border-gold/30 rounded-full text-gold text-sm"> ✨ أكثر من 10 سنوات من الإبداع </span>
+      </div>
+      <h1 id="hero-title" class="text-4xl sm:text-5xl lg:text-7xl font-black mb-6 animate-fadeInUp delay-100"><span class="text-white">شريكك الإبداعي</span> <br><span class="text-gold">في عالم الإعلان</span></h1>
+      <p class="text-lg sm:text-xl text-gray-400 max-w-2xl mx-auto mb-10 animate-fadeInUp delay-200">نقدم لك ��لولاً إعلانية متكاملة بأعلى معايير الجودة والاحترافية <br>
+        من المطبوعات إلى اللوح��ت العملاقة وتجهيز المعارض</p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4 animate-fadeInUp delay-300"><a href="#services" class="gradient-gold text-darker px-8 py-4 rounded-full font-bold text-lg hover:shadow-lg hover:shadow-gold/30 transition-all shine"> اكتشف خدماتنا </a> <a href="#contact" class="whatsapp-btn px-8 py-4 rounded-full font-bold text-lg flex items-center gap-3">
+        <svg class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+        </svg> تواصل الآن </a>
+      </div><!-- Stats -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 mt-20 animate-fadeInUp delay-400">
+       <div class="text-center p-6 bg-dark/50 rounded-2xl border border-gold/10">
+        <div class="text-3xl sm:text-4xl font-black text-gold mb-2">
+         +500
+        </div>
+        <div class="text-gray-400 text-sm">
+         عميل سعيد
+        </div>
+       </div>
+       <div class="text-center p-6 bg-dark/50 rounded-2xl border border-gold/10">
+        <div class="text-3xl sm:text-4xl font-black text-gold mb-2">
+         +1000
+        </div>
+        <div class="text-gray-400 text-sm">
+         مشروع منجز
+        </div>
+       </div>
+       <div class="text-center p-6 bg-dark/50 rounded-2xl border border-gold/10">
+        <div class="text-3xl sm:text-4xl font-black text-gold mb-2">
+         10+
+        </div>
+        <div class="text-gray-400 text-sm">
+         سنوات خبرة
+        </div>
+       </div>
+       <div class="text-center p-6 bg-dark/50 rounded-2xl border border-gold/10">
+        <div class="text-3xl sm:text-4xl font-black text-gold mb-2">
+         24/7
+        </div>
+        <div class="text-gray-400 text-sm">
+         دعم متواصل
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Services Section -->
+   <section id="services" class="py-20 bg-dark">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="text-center mb-16"><span class="text-gold text-sm font-medium tracking-wider uppercase">خدماتنا المميزة</span>
+      <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black mt-4 mb-6">حلول إعلانية <span class="text-gold">متكاملة</span></h2>
+      <p class="text-gray-400 max-w-2xl mx-auto">نقدم مجموعة شاملة من الخدمات الإعلانية لتلبية جميع احتياجات عملك</p>
+     </div>
+     <div class="grid grid-cols-1 md:grid-cols-2 gap-8"><!-- Service 1: Commercial Prints -->
+      <div class="card-hover bg-darker rounded-3xl p-8 border border-gold/10 relative overflow-hidden group">
+       <div class="absolute top-0 right-0 w-40 h-40 bg-gold/5 rounded-full blur-3xl group-hover:bg-gold/10 transition-all"></div>
+       <div class="relative">
+        <div class="w-20 h-20 gradient-gold rounded-2xl flex items-center justify-center mb-6 shine">
+         <svg class="w-10 h-10 text-darker" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z" />
+         </svg>
+        </div>
+        <h3 class="text-2xl font-bold mb-4 text-white">المطبوعات التجارية</h3>
+        <p class="text-gray-400 mb-6 leading-relaxed">كروت العمل الفاخرة، البروشورات الاحترافية، قوائم الطعام المميزة، ال��كياس الورقية الراقية، والمزيد من المطبوعات عالية الجودة</p>
+        <div class="flex flex-wrap gap-2 mb-8"><span class="px-3 py-1 bg-gold/10 text-gold text-sm rounded-full">كروت عمل</span> <span class="px-3 py-1 bg-gold/10 text-gold text-sm rounded-full">بروشورات</span> <span class="px-3 py-1 bg-gold/10 text-gold text-sm rounded-full">منيو</span> <span class="px-3 py-1 bg-gold/10 text-gold text-sm rounded-full">أكياس ورقية</span>
+        </div><button onclick="orderWhatsApp('prints')" class="whatsapp-btn w-full py-4 rounded-xl font-bold flex items-center justify-center gap-3">
+         <svg class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+         </svg> اطلب عبر واتساب </button>
+       </div>
+      </div><!-- Service 2: Signs & Facades -->
+      <div class="card-hover bg-darker rounded-3xl p-8 border border-gold/10 relative overflow-hidden group">
+       <div class="absolute top-0 right-0 w-40 h-40 bg-gold/5 rounded-full blur-3xl group-hover:bg-gold/10 transition-all"></div>
+       <div class="relative">
+        <div class="w-20 h-20 gradient-gold rounded-2xl flex items-center justify-center mb-6 shine">
+         <svg class="w-10 h-10 text-darker" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7m0 10a2 2 0 002 2h2a2 2 0 002-2V7a2 2 0 00-2-2h-2a2 2 0 00-2 2" />
+         </svg>
+        </div>
+        <h3 class="text-2xl font-bold mb-4 text-white">اللوحات والواجهات</h3>
+        <p class="text-gray-400 mb-6 leading-relaxed">حروف بارزة مضيئة، لوحات فليكس عملاقة، لوحات إرشادية احترافية، وواجهات محلات مميزة تجذب الأنظار</p>
+        <div class="flex flex-wrap gap-2 mb-8"><span class="px-3 py-1 bg-gold/10 text-gold text-sm rounded-full">حروف بارزة</span> <span class="px-3 py-1 bg-gold/10 text-gold text-sm rounded-full">لوحات فليكس</span> <span class="px-3 py-1 bg-gold/10 text-gold text-sm rounded-full">لوحات إرشادية</span> <span class="px-3 py-1 bg-gold/10 text-gold text-sm rounded-full">واجهات</span>
+        </div><button onclick="orderWhatsApp('signs')" class="whatsapp-btn w-full py-4 rounded-xl font-bold flex items-center justify-center gap-3">
+         <svg class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+         </svg> اطلب عبر واتساب </button>
+       </div>
+      </div><!-- Service 3: Event Setup -->
+      <div class="card-hover bg-darker rounded-3xl p-8 border border-gold/10 relative overflow-hidden group">
+       <div class="absolute top-0 right-0 w-40 h-40 bg-gold/5 rounded-full blur-3xl group-hover:bg-gold/10 transition-all"></div>
+       <div class="relative">
+        <div class="w-20 h-20 gradient-gold rounded-2xl flex items-center justify-center mb-6 shine">
+         <svg class="w-10 h-10 text-darker" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+         </svg>
+        </div>
+        <h3 class="text-2xl font-bold mb-4 text-white">تجهيز المناسبات</h3>
+        <p class="text-gray-400 mb-6 leading-relaxed">رول أب أنيق، ستاندات معارض احترافية، خلفيات تصوير (بوب أب)، وتجهيزات كاملة للمعارض والمؤتمرات</p>
+        <div class="flex flex-wrap gap-2 mb-8"><span class="px-3 py-1 bg-gold/10 text-gold text-sm rounded-full">رول أب</span> <span class="px-3 py-1 bg-gold/10 text-gold text-sm rounded-full">ستاندات</span> <span class="px-3 py-1 bg-gold/10 text-gold text-sm rounded-full">خلفيات تصوير</span> <span class="px-3 py-1 bg-gold/10 text-gold text-sm rounded-full">بوب أب</span>
+        </div><button onclick="orderWhatsApp('events')" class="whatsapp-btn w-full py-4 rounded-xl font-bold flex items-center justify-center gap-3">
+         <svg class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+         </svg> اطلب عبر واتساب </button>
+       </div>
+      </div><!-- Service 4: Gifts & Awards -->
+      <div class="card-hover bg-darker rounded-3xl p-8 border border-gold/10 relative overflow-hidden group">
+       <div class="absolute top-0 right-0 w-40 h-40 bg-gold/5 rounded-full blur-3xl group-hover:bg-gold/10 transition-all"></div>
+       <div class="relative">
+        <div class="w-20 h-20 gradient-gold rounded-2xl flex items-center justify-center mb-6 shine">
+         <svg class="w-10 h-10 text-darker" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7" />
+         </svg>
+        </div>
+        <h3 class="text-2xl font-bold mb-4 text-white">الهدايا والدروع</h3>
+        <p class="text-gray-400 mb-6 leading-relaxed">دروع كريستال فاخرة، أقلام مميزة، أكواب مطبوعة، تقاويم سنوية، وهدايا دعائية راقية لعملائك</p>
+        <div class="flex flex-wrap gap-2 mb-8"><span class="px-3 py-1 bg-gold/10 text-gold text-sm rounded-full">دروع كريستال</span> <span class="px-3 py-1 bg-gold/10 text-gold text-sm rounded-full">أقلام</span> <span class="px-3 py-1 bg-gold/10 text-gold text-sm rounded-full">أكواب</span> <span class="px-3 py-1 bg-gold/10 text-gold text-sm rounded-full">تقاويم</span>
+        </div><button onclick="orderWhatsApp('gifts')" class="whatsapp-btn w-full py-4 rounded-xl font-bold flex items-center justify-center gap-3">
+         <svg class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+         </svg> اطلب عبر واتساب </button>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- About Section -->
+   <section id="about" class="py-20 bg-darker hero-pattern">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <div><span class="text-gold text-sm font-medium tracking-wider uppercase">من نحن</span>
+       <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black mt-4 mb-6"><span class="text-gold">بيلسان الرياض</span> <br>
+         قصة نجاح سعودية</h2>
+       <p class="text-gray-400 text-lg leading-relaxed mb-8">منذ أكثر من عقد من الزمان، نقدم لعملائنا في المملك�� العربية السعودية حلولاً إعلانية مبتكرة وعصرية. نفخر بكوننا شركاء نجاح ��مئات الشركات والمؤسسات.</p>
+       <div class="space-y-4">
+        <div class="flex items-center gap-4">
+         <div class="w-12 h-12 bg-gold/20 rounded-xl flex items-center justify-center">
+          <svg class="w-6 h-6 text-gold" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+          </svg>
+         </div><span class="text-white">جودة عالية بأسع��ر ��نافسة</span>
+        </div>
+        <div class="flex items-center gap-4">
+         <div class="w-12 h-12 bg-gold/20 rounded-xl flex items-center justify-center">
+          <svg class="w-6 h-6 text-gold" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+          </svg>
+         </div><span class="text-white">فريق عمل محترف وخبرة طويلة</span>
+        </div>
+        <div class="flex items-center gap-4">
+         <div class="w-12 h-12 bg-gold/20 rounded-xl flex items-center justify-center">
+          <svg class="w-6 h-6 text-gold" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+          </svg>
+         </div><span class="text-white">سرعة في التنفيذ والتسليم</span>
+        </div>
+        <div class="flex items-center gap-4">
+         <div class="w-12 h-12 bg-gold/20 rounded-xl flex items-center justify-center">
+          <svg class="w-6 h-6 text-gold" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+          </svg>
+         </div><span class="text-white">دعم فني متواصل على مدار الساعة</span>
+        </div>
+       </div>
+      </div>
+      <div class="relative">
+       <div class="aspect-square bg-dark rounded-3xl border border-gold/20 p-8 flex items-center justify-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-gold/10 to-transparent"></div>
+        <div class="text-center relative z-10">
+         <div class="w-32 h-32 gradient-gold rounded-full flex items-center justify-center mx-auto mb-6 shine float-animation">
+          <svg class="w-16 h-16 text-darker" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+          </svg>
+         </div>
+         <h3 class="text-3xl font-black text-gold mb-2">بيلسان</h3>
+         <p class="text-gray-400">الإبداع في كل تفصيلة</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- CTA Section -->
+   <section id="contact" class="py-20 bg-darker">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+     <div class="bg-gradient-to-r from-gold/20 via-gold/10 to-gold/20 rounded-3xl p-12 border border-gold/30 relative overflow-hidden">
+      <div class="absolute inset-0 hero-pattern"></div>
+      <div class="relative z-10">
+       <h2 class="text-3xl sm:text-4xl font-black mb-6">جاهز لبدء مشروعك؟</h2>
+       <p class="text-gray-300 text-lg mb-8 max-w-2xl mx-auto">تواصل معنا الآن واحصل على استشارة مجانية وعرض سعر مخصص لاحتياجاتك</p><button onclick="orderWhatsApp('general')" class="whatsapp-btn px-10 py-5 rounded-full font-bold text-xl flex items-center justify-center gap-4 mx-auto">
+        <svg class="w-8 h-8" fill="currentColor" viewbox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+        </svg> ابدأ الآن عبر واتساب </button>
+      </div>
+     </div>
+    </div>
+   </section><!-- Footer -->
+   <footer class="bg-dark border-t border-gold/10 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-3">
+       <div class="w-10 h-10 gradient-gold rounded-lg flex items-center justify-center">
+        <svg class="w-5 h-5 text-darker" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+        </svg>
+       </div><span id="footer-company-name" class="text-gold font-bold">بيلسان الرياض</span>
+      </div>
+      <p class="text-gray-500 text-sm">© 2024 بيلسان الرياض. جميع الحقوق محفوظة</p>
+      <div class="flex items-center gap-4"><a href="#" class="w-10 h-10 bg-gold/10 rounded-full flex items-center justify-center text-gold hover:bg-gold/20 transition-colors">
+        <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+        </svg></a> <a href="#" class="w-10 h-10 bg-gold/10 rounded-full flex items-center justify-center text-gold hover:bg-gold/20 transition-colors">
+        <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z" />
+        </svg></a>
+      </div>
+     </div>
+    </div>
+   </footer>
+  </div>
+  <script>
+    // Default configuration
+    const defaultConfig = {
+      company_name: 'بيلسان الرياض',
+      hero_title: 'شريكك الإبداعي في عالم الإعلان',
+      whatsapp_number: '966594001062'
+    };
+
+    // WhatsApp messages for each service
+    const whatsappMessages = {
+      prints: 'أهلاً بيلسان، أود الاستفسار عن طباعة كروت/مطبوعات ورقية',
+      signs: 'أهلاً بيلسان، أطلب معاينة لتنفيذ لوحة إعلانية لمقري',
+      events: 'أهلاً بيلسان، ��حتاج تجهيز ستاندات ورول أب لمعرضي',
+      gifts: 'أهلاً بيلسان، أطلب عرض سعر لهدايا دعائية ومطبوعة',
+      general: 'أهلاً بيلسان، أود الاستفسار عن خدماتكم'
+    };
+
+    // Order via WhatsApp function
+    function orderWhatsApp(service) {
+      const config = window.elementSdk ? window.elementSdk.config : defaultConfig;
+      const phone = config.whatsapp_number || defaultConfig.whatsapp_number;
+      const message = encodeURIComponent(whatsappMessages[service] || whatsappMessages.general);
+      const url = `https://wa.me/${phone}?text=${message}`;
+      window.open(url, '_blank', 'noopener,noreferrer');
+    }
+
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth' });
+          if (mobileMenu) mobileMenu.classList.add('hidden');
+        }
+      });
+    });
+
+    // Update UI based on config
+    function updateUI(config) {
+      const companyName = config.company_name || defaultConfig.company_name;
+      const heroTitle = config.hero_title || defaultConfig.hero_title;
+      const whatsappNumber = config.whatsapp_number || defaultConfig.whatsapp_number;
+
+      // Update company name
+      const navCompanyName = document.getElementById('nav-company-name');
+      if (navCompanyName) navCompanyName.textContent = companyName;
+      
+      const footerCompanyName = document.getElementById('footer-company-name');
+      if (footerCompanyName) footerCompanyName.textContent = companyName;
+
+      // Update hero title
+      const heroTitleEl = document.getElementById('hero-title');
+      if (heroTitleEl) {
+        const parts = heroTitle.split(' ');
+        const midpoint = Math.ceil(parts.length / 2);
+        const firstLine = parts.slice(0, midpoint).join(' ');
+        const secondLine = parts.slice(midpoint).join(' ');
+        heroTitleEl.innerHTML = `<span class="text-white">${firstLine}</span><br><span class="text-gold">${secondLine}</span>`;
+      }
+
+      // Update WhatsApp link
+      const displayWhatsappLink = document.getElementById('display-whatsapp-link');
+      if (displayWhatsappLink) {
+        const formatted = whatsappNumber.replace(/(\d{3})(\d{2})(\d{3})(\d{4})/, '+$1 $2 $3 $4');
+        displayWhatsappLink.textContent = formatted;
+        displayWhatsappLink.href = `https://wa.me/${whatsappNumber}`;
+      }
+    }
+
+    // Initialize Element SDK
+    if (window.elementSdk) {
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange: async (config) => {
+          updateUI(config);
+        },
+        mapToCapabilities: (config) => ({
+          recolorables: [],
+          borderables: [],
+          fontEditable: undefined,
+          fontSizeable: undefined
+        }),
+        mapToEditPanelValues: (config) => new Map([
+          ['company_name', config.company_name || defaultConfig.company_name],
+          ['hero_title', config.hero_title || defaultConfig.hero_title],
+          ['whatsapp_number', config.whatsapp_number || defaultConfig.whatsapp_number]
+        ])
+      });
+    } else {
+      updateUI(defaultConfig);
+    }
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9c9aede330d111bf',t:'MTc3MDM4Mzg2Mi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
